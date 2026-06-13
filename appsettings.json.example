@@ -1,0 +1,9 @@
+{
+  "OpenAI": {
+    "ApiKey": "your-openai-api-key-here",
+    "Model": "gpt-4o-mini"
+  },
+  "Weather": {
+    "ApiKey": "your-openweathermap-api-key-here"
+  }
+}
